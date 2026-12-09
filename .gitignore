@@ -1,0 +1,2 @@
+# Local Arduino compile output when using --build-path build
+/build/
